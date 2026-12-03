@@ -4,6 +4,6 @@ import pymysql
 con = pymysql.connect(
     host="localhost",
     user="root",
-    password="root123",
+    password="root100",
     database="eshoppy_db"
 )
